@@ -2,7 +2,7 @@ from .__version__ import __description__, __title__, __version__
 from ._api import delete, get, head, options, patch, post, put, request, stream
 from ._auth import Auth, BasicAuth, DigestAuth, NetRCAuth
 from ._client import USE_CLIENT_DEFAULT, AsyncClient, Client
-from ._config import Limits, Proxy, Timeout, create_ssl_context
+from ._config import Limits, Proxy, Timeout
 from ._content import ByteStream
 from ._exceptions import (
     CloseError,
@@ -36,11 +36,6 @@ from ._exceptions import (
 )
 from ._models import Cookies, Headers, Request, Response
 from ._status_codes import codes
-from ._transports.asgi import ASGITransport
-from ._transports.base import AsyncBaseTransport, BaseTransport
-from ._transports.default import AsyncHTTPTransport, HTTPTransport
-from ._transports.mock import MockTransport
-from ._transports.wsgi import WSGITransport
 from ._types import AsyncByteStream, SyncByteStream
 from ._urls import URL, QueryParams
 
@@ -63,13 +58,9 @@ __all__ = [
     "__description__",
     "__title__",
     "__version__",
-    "ASGITransport",
-    "AsyncBaseTransport",
     "AsyncByteStream",
     "AsyncClient",
-    "AsyncHTTPTransport",
     "Auth",
-    "BaseTransport",
     "BasicAuth",
     "ByteStream",
     "Client",
@@ -79,7 +70,6 @@ __all__ = [
     "ConnectTimeout",
     "CookieConflict",
     "Cookies",
-    "create_ssl_context",
     "DecodingError",
     "delete",
     "DigestAuth",
@@ -88,12 +78,10 @@ __all__ = [
     "Headers",
     "HTTPError",
     "HTTPStatusError",
-    "HTTPTransport",
     "InvalidURL",
     "Limits",
     "LocalProtocolError",
     "main",
-    "MockTransport",
     "NetRCAuth",
     "NetworkError",
     "options",
@@ -128,7 +116,6 @@ __all__ = [
     "USE_CLIENT_DEFAULT",
     "WriteError",
     "WriteTimeout",
-    "WSGITransport",
 ]
 
 
